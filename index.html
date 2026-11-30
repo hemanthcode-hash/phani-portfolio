@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sai Phani Chandra | DevOps Engineer • AWS & Kubernetes (EKS) • Terraform • GitOps</title>
+  <meta name="description" content="Portfolio of Sai Phani Chandra - DevOps Engineer with 6+ years in IT specializing in AWS, Amazon EKS, Terraform, Argo CD, CI/CD, Prometheus, Grafana, and Site Reliability Engineering.">
+  <meta name="keywords" content="Sai Phani Chandra, DevOps Engineer, AWS, Kubernetes, EKS, Terraform, Argo CD, Helm, Prometheus, Grafana, GitOps, SRE, Hyderabad">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Ambient Grid & Glow -->
+  <div class="bg-grid"></div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo">
+        <div class="brand-badge">SC</div>
+        <span>Sai Phani Chandra</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#architecture" class="nav-link">GitOps Pipeline</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="javascript:void(0)" class="nav-link open-resume-modal">Resume</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <!-- Populated by JS -->
+        </button>
+        <button class="mobile-toggle-btn" id="mobile-toggle" aria-label="Open Navigation Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>DevOps Engineer • AWS & Kubernetes (EKS) • 6+ Years in IT</span>
+          </div>
+          <h1 class="hero-title">
+            Scaling <span class="gradient-text">Cloud Infrastructure</span>, GitOps Delivery & Observability.
+          </h1>
+          <p class="hero-subtitle">
+            Hi, I'm <strong>Sai Phani Chandra</strong>. I engineer production Kubernetes clusters on <strong>Amazon EKS</strong>, automate infrastructure with <strong>Terraform</strong>, deliver zero-downtime microservices using <strong>Helm & Argo CD</strong>, and ensure 99.9% uptime with <strong>Prometheus & Grafana</strong>.
+          </p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              View Projects & Case Studies
+            </a>
+            <button class="btn btn-secondary open-resume-modal">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume (PDF)
+            </button>
+            <a href="#contact" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              Get in Touch
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-number">6+</span>
+              <span class="stat-label">Years in IT</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">40%</span>
+              <span class="stat-label">IaC Setup Cut</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">99.9%</span>
+              <span class="stat-label">Uptime Delivered</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">30+</span>
+              <span class="stat-label">Security Vulns Fixed</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Portrait Image -->
+        <div class="hero-visual">
+          <div class="portrait-wrapper">
+            <div class="portrait-glow"></div>
+            <div class="portrait-inner">
+              <img src="assets/images/profile.jpg" alt="Sai Phani Chandra - Professional Headshot" class="portrait-img">
+            </div>
+
+            <!-- Floating Tech Badges -->
+            <div class="floating-pill pill-1">
+              <span>☸️</span>
+              <span>Amazon EKS & Helm</span>
+            </div>
+            <div class="floating-pill pill-2">
+              <span>🚀</span>
+              <span>Argo CD & GitOps</span>
+            </div>
+            <div class="floating-pill pill-3">
+              <span>📊</span>
+              <span>Prometheus & Grafana</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Site Reliability & Cloud Engineering</h2>
+          <p class="section-desc">Bridging cloud infrastructure, GitOps automation, and mission-critical database reliability.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Who I Am</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 16px;">
+              I am a <strong>DevOps Engineer</strong> based in Hyderabad with <strong>6+ years in IT</strong>, including <strong>3 years of specialized hands-on DevOps and Cloud Engineering on AWS</strong>.
+            </p>
+            <p style="color: var(--text-secondary); margin-bottom: 16px;">
+              My expertise spans running microservices on <strong>Amazon EKS</strong> with Helm and Argo CD, engineering infrastructure as code via <strong>Terraform</strong>, configuring comprehensive observability stacks with <strong>Prometheus, Grafana, and Alertmanager</strong>, and automating Linux systems with Python and Bash.
+            </p>
+            <p style="color: var(--text-secondary);">
+              I also bring extensive foundational experience as an <strong>Oracle DBA (RAC, Data Guard, GoldenGate, RMAN)</strong> from IBM and Infosys. This rare blend of cloud-native Kubernetes orchestration and high-availability enterprise database reliability makes me uniquely equipped for high-stakes Site Reliability Engineering (SRE) and production operations.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon">☸️</div>
+              <div class="pillar-content">
+                <h4>Kubernetes & Cloud GitOps</h4>
+                <p>Deploying microservices on AWS EKS using Helm charts, Ingress routing, HPA autoscaling, and Argo CD automated rollouts.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon">🏗️</div>
+              <div class="pillar-content">
+                <h4>Infrastructure as Code (IaC)</h4>
+                <p>Writing reusable Terraform modules for AWS VPCs, subnets, and EKS node groups, slashing environment setup time by 40%.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon">📊</div>
+              <div class="pillar-content">
+                <h4>Observability & 99.9% SRE Uptime</h4>
+                <p>Prometheus metrics scraping, Grafana dashboards, Alertmanager escalation, and CloudWatch alarms for proactive incident response.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon">🛡️</div>
+              <div class="pillar-content">
+                <h4>DevSecOps & High Availability</h4>
+                <p>SonarQube code analysis, Trivy container image scanning, AWS IAM, Secrets Manager, and Oracle RAC disaster recovery.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Core Technical Stack</span>
+          <h2 class="section-title">Skills & Technologies</h2>
+          <p class="section-desc">Comprehensive toolkit across cloud infrastructure, container orchestration, CI/CD, and databases.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="skills-filter">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="cicd">CI/CD & GitOps</button>
+          <button class="filter-btn" data-filter="k8s">Kubernetes & Containers</button>
+          <button class="filter-btn" data-filter="iac">IaC & Automation</button>
+          <button class="filter-btn" data-filter="obs">Observability & Monitoring</button>
+          <button class="filter-btn" data-filter="sec">DevSecOps & Security</button>
+          <button class="filter-btn" data-filter="db">Databases (Oracle & SQL)</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- CI/CD & GitOps -->
+          <div class="skill-category-card" data-category="cicd">
+            <div class="category-header">
+              <div class="category-icon">🚀</div>
+              <div class="category-title">CI/CD & GitOps</div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Jenkins</span>
+              <span class="skill-tag">GitHub Actions</span>
+              <span class="skill-tag">Argo CD</span>
+              <span class="skill-tag">Git & GitHub</span>
+              <span class="skill-tag">Nexus Repository</span>
+              <span class="skill-tag">Rolling Deployments</span>
+              <span class="skill-tag">Automated Rollbacks</span>
+              <span class="skill-tag">Auto-Sync</span>
+            </div>
+          </div>
+
+          <!-- Kubernetes & Containers -->
+          <div class="skill-category-card" data-category="k8s">
+            <div class="category-header">
+              <div class="category-icon">☸️</div>
+              <div class="category-title">Containerization & K8s</div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">Kubernetes</span>
+              <span class="skill-tag">Amazon EKS</span>
+              <span class="skill-tag">Helm Charts</span>
+              <span class="skill-tag">Ingress Controllers</span>
+              <span class="skill-tag">ConfigMaps & Secrets</span>
+              <span class="skill-tag">HPA (Autoscaling)</span>
+              <span class="skill-tag">Kubernetes RBAC</span>
+            </div>
+          </div>
+
+          <!-- IaC & Configuration -->
+          <div class="skill-category-card" data-category="iac">
+            <div class="category-header">
+              <div class="category-icon">🏗️</div>
+              <div class="category-title">IaC & Configuration</div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Terraform (Modules)</span>
+              <span class="skill-tag">AWS CloudFormation</span>
+              <span class="skill-tag">Ansible (Playbooks)</span>
+              <span class="skill-tag">AWS EC2 & VPC</span>
+              <span class="skill-tag">AWS IAM</span>
+              <span class="skill-tag">AWS S3</span>
+              <span class="skill-tag">Configuration Mgmt</span>
+            </div>
+          </div>
+
+          <!-- Monitoring & Observability -->
+          <div class="skill-category-card" data-category="obs">
+            <div class="category-header">
+              <div class="category-icon">📊</div>
+              <div class="category-title">Monitoring & SRE</div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Prometheus</span>
+              <span class="skill-tag">Grafana</span>
+              <span class="skill-tag">Alertmanager</span>
+              <span class="skill-tag">AWS CloudWatch</span>
+              <span class="skill-tag">SRE Dashboards</span>
+              <span class="skill-tag">Cluster Alerting</span>
+              <span class="skill-tag">SLAs / 99.9% Uptime</span>
+              <span class="skill-tag">Root Cause Analysis</span>
+            </div>
+          </div>
+
+          <!-- DevSecOps & Security -->
+          <div class="skill-category-card" data-category="sec">
+            <div class="category-header">
+              <div class="category-icon">🛡️</div>
+              <div class="category-title">DevSecOps & Security</div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">SonarQube</span>
+              <span class="skill-tag">Trivy Image Scanner</span>
+              <span class="skill-tag">AWS IAM Roles</span>
+              <span class="skill-tag">Security Groups</span>
+              <span class="skill-tag">AWS Secrets Manager</span>
+              <span class="skill-tag">CVE Remediation</span>
+              <span class="skill-tag">RBAC Hardening</span>
+            </div>
+          </div>
+
+          <!-- Scripting & OS -->
+          <div class="skill-category-card" data-category="iac">
+            <div class="category-header">
+              <div class="category-icon">💻</div>
+              <div class="category-title">Scripting & OS</div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Bash / Shell</span>
+              <span class="skill-tag">Python Scripting</span>
+              <span class="skill-tag">PowerShell</span>
+              <span class="skill-tag">Linux (RHEL, Ubuntu)</span>
+              <span class="skill-tag">CentOS & Unix</span>
+              <span class="skill-tag">Nginx Web Server</span>
+              <span class="skill-tag">Apache</span>
+            </div>
+          </div>
+
+          <!-- Databases & High Availability -->
+          <div class="skill-category-card" data-category="db">
+            <div class="category-header">
+              <div class="category-icon">🗄️</div>
+              <div class="category-title">Databases & HA DBA</div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Oracle 11g–19c</span>
+              <span class="skill-tag">Oracle RAC</span>
+              <span class="skill-tag">Data Guard (DR)</span>
+              <span class="skill-tag">GoldenGate</span>
+              <span class="skill-tag">ASM Storage</span>
+              <span class="skill-tag">RMAN Backup/Restore</span>
+              <span class="skill-tag">Oracle OEM</span>
+              <span class="skill-tag">SQL Performance Tuning</span>
+            </div>
+          </div>
+
+          <!-- Process & ITSM -->
+          <div class="skill-category-card" data-category="obs">
+            <div class="category-header">
+              <div class="category-icon">⚙️</div>
+              <div class="category-title">Process & ITSM</div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">ServiceNow</span>
+              <span class="skill-tag">Jira</span>
+              <span class="skill-tag">ITIL Framework</span>
+              <span class="skill-tag">Agile / Scrum</span>
+              <span class="skill-tag">Incident Management</span>
+              <span class="skill-tag">Change Records</span>
+              <span class="skill-tag">Runbooks & SOPs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Work History</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-desc">Over 6 years of enterprise track record across DevOps, Cloud, and SRE operations.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Role 1: VSM Infotech -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">DevOps Engineer</h3>
+                  <div class="company-name">
+                    VSM INFOTECH PVT LTD <span class="client-badge">Client: Penske</span> • Hyderabad
+                  </div>
+                </div>
+                <div class="timeline-date">04/2024 – 11/2026</div>
+              </div>
+
+              <div class="timeline-body">
+                <p style="color: var(--text-primary); margin-bottom: 12px; font-weight: 500;">
+                  Led cloud infrastructure provisioning and application delivery for Penske enterprise applications on AWS as part of a 4-engineer squad.
+                </p>
+                <ul>
+                  <li>Created Docker images and orchestrated <strong>3 microservices on Amazon EKS</strong> using <strong>Helm charts</strong> and Ingress, troubleshooting build and runtime issues.</li>
+                  <li>Configured <strong>Prometheus, Grafana, and Alertmanager</strong> for cluster health monitoring, custom observability dashboards, and alert triggers.</li>
+                  <li>Wrote modular, reusable <strong>Terraform modules</strong> for AWS infrastructure, cutting environment setup time by approximately <strong>40%</strong>.</li>
+                  <li>Built automated <strong>Jenkins pipelines and GitHub Actions workflows</strong> automating continuous build, test, and deployment across Dev, Test, and Production.</li>
+                  <li>Configured <strong>Argo CD for GitOps deployments</strong> with auto-sync, automated health checks, rolling updates, and instant rollbacks.</li>
+                  <li>Handled production incidents, change records, and root cause analysis (RCA) via <strong>ServiceNow</strong>; assisted with Oracle RAC, Data Guard, GoldenGate, and RMAN operations.</li>
+                  <li>Resolved build, deployment, and runtime failures across the pipeline, coordinating closely with developers and operations teams.</li>
+                  <li>Integrated <strong>SonarQube</strong> static code analysis and <strong>Trivy</strong> container image scanning into CI stages, fixing about <strong>30 security vulnerabilities</strong>.</li>
+                  <li>Managed <strong>AWS IAM, Security Groups, Secrets Manager, and Kubernetes RBAC</strong> across three isolated tiers.</li>
+                  <li>Automated Linux system administration, health checks, and config management using <strong>Python, Bash, PowerShell</strong>, and <strong>Ansible playbooks</strong>.</li>
+                </ul>
+
+                <div class="env-tags">
+                  <strong>Environment:</strong> 
+                  <span>AWS (EC2, VPC, EKS, IAM, S3, CloudWatch)</span>
+                  <span>Terraform</span>
+                  <span>Jenkins</span>
+                  <span>GitHub Actions</span>
+                  <span>Python</span>
+                  <span>Docker</span>
+                  <span>Kubernetes</span>
+                  <span>Helm</span>
+                  <span>Argo CD</span>
+                  <span>Ansible</span>
+                  <span>SonarQube</span>
+                  <span>Trivy</span>
+                  <span>Prometheus</span>
+                  <span>Grafana</span>
+                  <span>Linux</span>
+                  <span>ServiceNow</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Role 2: Infosys -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">Senior System Engineer</h3>
+                  <div class="company-name">
+                    Infosys PVT LTD <span class="client-badge">Clients: DTCC | Zoetis</span> • Hyderabad
+                  </div>
+                </div>
+                <div class="timeline-date">06/2022 – 01/2024</div>
+              </div>
+
+              <div class="timeline-body">
+                <ul>
+                  <li>Developed and maintained automated CI/CD workflows and deployment scripts using <strong>GitHub Actions, Shell scripting, and Nexus</strong>.</li>
+                  <li>Implemented <strong>Prometheus and Grafana</strong> monitoring dashboards and alerting to provide end-to-end infrastructure visibility and maintain <strong>99.9% uptime SLA</strong>.</li>
+                  <li>Managed Linux servers and AWS EC2 environments across development, testing, and production.</li>
+                  <li>Participated in 24x7 production incident management, troubleshooting, change management, and Root Cause Analysis (RCA).</li>
+                  <li>Supported Oracle database administration across <strong>Oracle 11g–19c</strong>, including RAC clusters, Data Guard replication, GoldenGate sync, RMAN backup/recovery, disaster recovery drills, and performance tuning.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Role 3: IBM -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">Oracle Database Administrator</h3>
+                  <div class="company-name">
+                    IBM INDIA PVT LTD <span class="client-badge">Client: UPS</span> • Chennai
+                  </div>
+                </div>
+                <div class="timeline-date">06/2020 – 05/2022</div>
+              </div>
+
+              <div class="timeline-body">
+                <ul>
+                  <li>Administered mission-critical production Oracle databases in enterprise Linux/Unix environments.</li>
+                  <li>Managed multi-node <strong>Oracle RAC</strong> clusters and monitored database health using <strong>Oracle Enterprise Manager (OEM)</strong>.</li>
+                  <li>Performed <strong>RMAN</strong> backup and recovery operations and supported <strong>Data Guard</strong> real-time replication and disaster recovery failover testing.</li>
+                  <li>Automated routine database health checks, tablespace monitoring, and log rotation using <strong>Shell scripting</strong>, reducing manual reporting effort by <strong>50%</strong>.</li>
+                  <li>Maintained comprehensive operational runbooks and Standard Operating Procedures (SOPs), supporting rapid production database troubleshooting.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Case Studies Section -->
+    <section class="section" id="projects" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Case Studies</span>
+          <h2 class="section-title">Key Projects & Deliverables</h2>
+          <p class="section-desc">Production deliverables across Kubernetes orchestration, DevSecOps pipelines, and database reliability.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Case Study 1: Penske EKS GitOps -->
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-time">04/2024 – 11/2026</span>
+              <span class="project-badge">Production Live</span>
+            </div>
+            <h3 class="project-title">Penske Cloud Infrastructure & EKS GitOps Platform</h3>
+            <p class="project-desc">
+              Complete AWS infrastructure provisioning with Terraform and container orchestration on Amazon EKS. Packaged 3 microservices into Helm charts with Ingress routing and Argo CD declarative GitOps rollouts.
+            </p>
+            <div class="project-metrics">
+              <div class="metric-item">
+                <span class="metric-icon">⚡</span>
+                <span>40% Faster environment provisioning with Terraform</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-icon">🔄</span>
+                <span>Zero-downtime rolling deployments via Argo CD</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="project-tech-badge">AWS EKS</span>
+              <span class="project-tech-badge">Terraform</span>
+              <span class="project-tech-badge">Argo CD</span>
+              <span class="project-tech-badge">Helm</span>
+              <span class="project-tech-badge">Docker</span>
+              <span class="project-tech-badge">Ingress</span>
+              <span class="project-tech-badge">HPA</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary view-case-study" data-study="penske" style="width: 100%;">
+                View Architecture & Details
+              </button>
+            </div>
+          </div>
+
+          <!-- Case Study 2: DevSecOps & Security Remediation -->
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-time">04/2024 – 11/2026</span>
+              <span class="project-badge">Security Hardened</span>
+            </div>
+            <h3 class="project-title">Automated DevSecOps Pipeline & Vulnerability Remediation</h3>
+            <p class="project-desc">
+              Built end-to-end CI/CD pipelines integrating Jenkins, GitHub Actions, and automated quality gates with SonarQube and Trivy container image scanning.
+            </p>
+            <div class="project-metrics">
+              <div class="metric-item">
+                <span class="metric-icon">🛡️</span>
+                <span>Remediated ~30 vulnerabilities before production</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-icon">🔐</span>
+                <span>Strict IAM, Secrets Manager & Kubernetes RBAC</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="project-tech-badge">Jenkins</span>
+              <span class="project-tech-badge">GitHub Actions</span>
+              <span class="project-tech-badge">SonarQube</span>
+              <span class="project-tech-badge">Trivy</span>
+              <span class="project-tech-badge">Nexus</span>
+              <span class="project-tech-badge">Ansible</span>
+              <span class="project-tech-badge">Python</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary view-case-study" data-study="devsecops" style="width: 100%;">
+                View Architecture & Details
+              </button>
+            </div>
+          </div>
+
+          <!-- Case Study 3: Observability Stack -->
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-time">06/2022 – 01/2024</span>
+              <span class="project-badge">99.9% SRE Uptime</span>
+            </div>
+            <h3 class="project-title">Enterprise Observability & 99.9% SRE Monitoring Stack</h3>
+            <p class="project-desc">
+              Engineered cluster-wide monitoring, custom dashboards, and severity alert routing for DTCC and Zoetis financial and healthcare systems.
+            </p>
+            <div class="project-metrics">
+              <div class="metric-item">
+                <span class="metric-icon">📊</span>
+                <span>Supported 99.9% uptime SLA across critical workloads</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-icon">⚡</span>
+                <span>Real-time Alertmanager routing and RCA workflows</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="project-tech-badge">Prometheus</span>
+              <span class="project-tech-badge">Grafana</span>
+              <span class="project-tech-badge">Alertmanager</span>
+              <span class="project-tech-badge">AWS CloudWatch</span>
+              <span class="project-tech-badge">Linux</span>
+              <span class="project-tech-badge">Shell</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary view-case-study" data-study="observability" style="width: 100%;">
+                View Architecture & Details
+              </button>
+            </div>
+          </div>
+
+          <!-- Case Study 4: Database SRE -->
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-time">06/2020 – 05/2022</span>
+              <span class="project-badge">High Availability</span>
+            </div>
+            <h3 class="project-title">Mission-Critical Oracle Database Reliability & DR Automation</h3>
+            <p class="project-desc">
+              Production database administration for global shipping logistics (UPS). Maintained multi-node Oracle RAC, Data Guard replication, and automated maintenance drills.
+            </p>
+            <div class="project-metrics">
+              <div class="metric-item">
+                <span class="metric-icon">⚙️</span>
+                <span>Reduced manual database reporting effort by 50%</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-icon">🛡️</span>
+                <span>Zero data loss during planned maintenance failovers</span>
+              </div>
+            </div>
+            <div class="project-tech">
+              <span class="project-tech-badge">Oracle RAC</span>
+              <span class="project-tech-badge">Data Guard</span>
+              <span class="project-tech-badge">GoldenGate</span>
+              <span class="project-tech-badge">RMAN</span>
+              <span class="project-tech-badge">ASM</span>
+              <span class="project-tech-badge">OEM</span>
+              <span class="project-tech-badge">Bash</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn btn-primary view-case-study" data-study="database_sre" style="width: 100%;">
+                View Architecture & Details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & GitOps Section -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">DevOps Architecture</span>
+          <h2 class="section-title">Automated GitOps & EKS Delivery Pipeline</h2>
+          <p class="section-desc">How I architect secure, automated continuous integration, GitOps rollouts, and telemetry.</p>
+        </div>
+
+        <div class="arch-card">
+          <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 8px;">End-to-End GitOps & Kubernetes Architecture</h3>
+          <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 24px;">
+            A declarative continuous delivery framework with automated quality gates, container vulnerability scanning, and proactive observability.
+          </p>
+
+          <div class="arch-flow">
+            <!-- Node 1 -->
+            <div class="arch-node">
+              <div class="arch-node-title">1. Code & Commit</div>
+              <div class="arch-node-sub">Git / GitHub Pull Requests + Branch Protection</div>
+              <div class="arch-arrow">➔</div>
+            </div>
+
+            <!-- Node 2 -->
+            <div class="arch-node">
+              <div class="arch-node-title">2. CI & Security Gates</div>
+              <div class="arch-node-sub">Jenkins / Actions + SonarQube + Trivy Scanning</div>
+              <div class="arch-arrow">➔</div>
+            </div>
+
+            <!-- Node 3 -->
+            <div class="arch-node">
+              <div class="arch-node-title">3. Artifact Registry</div>
+              <div class="arch-node-sub">Docker Images pushed to ECR / Nexus Repository</div>
+              <div class="arch-arrow">➔</div>
+            </div>
+
+            <!-- Node 4 -->
+            <div class="arch-node">
+              <div class="arch-node-title">4. GitOps Sync</div>
+              <div class="arch-node-sub">Argo CD watching Helm charts in Config Repo</div>
+              <div class="arch-arrow">➔</div>
+            </div>
+
+            <!-- Node 5 -->
+            <div class="arch-node">
+              <div class="arch-node-title">5. Amazon EKS & SRE</div>
+              <div class="arch-node-sub">Rolling Pods + Ingress + Prometheus & Grafana</div>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 30px;">
+            <div style="background: var(--bg-tertiary); padding: 20px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+              <h4 style="font-size: 1rem; font-weight: 700; color: var(--accent-primary); margin-bottom: 8px;">🏗️ Reusable Terraform Modules</h4>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+                Parameterized modules for AWS VPCs, EKS node groups, IAM policies, and Security Groups, cutting environment spin-up time by 40%.
+              </p>
+            </div>
+            <div style="background: var(--bg-tertiary); padding: 20px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+              <h4 style="font-size: 1rem; font-weight: 700; color: var(--accent-emerald); margin-bottom: 8px;">🛡️ Trivy & SonarQube Quality Gates</h4>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+                Security embedded directly into the build pipeline, preventing vulnerable packages and insecure code patterns from reaching production.
+              </p>
+            </div>
+            <div style="background: var(--bg-tertiary); padding: 20px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+              <h4 style="font-size: 1rem; font-weight: 700; color: var(--accent-cyan); margin-bottom: 8px;">📊 99.9% Observability & Alerting</h4>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+                Prometheus scraping cluster metrics, Grafana dashboards tracking SLA health, and Alertmanager routing incidents for rapid RCA resolution.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-card">
+          <div>
+            <div class="edu-degree">Bachelor of Technology (B.Tech)</div>
+            <div class="edu-college">KIET • Kakinada, Andhra Pradesh</div>
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px;">Graduated: 07/2015 – 05/2019</div>
+          </div>
+          <div class="edu-score">
+            Graduated (2019)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-desc">Open for DevOps, SRE, and Cloud Infrastructure opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info-card">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 24px;">Direct Contact Channels</h3>
+
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <div class="contact-label">Email Address</div>
+                <a href="mailto:mssphanichandra@gmail.com" class="contact-value">mssphanichandra@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📱</div>
+              <div>
+                <div class="contact-label">Phone</div>
+                <a href="tel:7207020539" class="contact-value">+91 7207020539</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">💼</div>
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <a href="https://linkedin.com/in/phani-mss" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/phani-mss</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-value" style="color: var(--text-primary); cursor: default;">Hyderabad, India</div>
+              </div>
+            </div>
+
+            <div style="margin-top: 32px; display: flex; gap: 12px; flex-wrap: wrap;">
+              <button class="btn btn-secondary" id="copy-email-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                Copy Email Address
+              </button>
+              <button class="btn btn-primary open-resume-modal">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download Resume (PDF)
+              </button>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" id="contact-form">
+            <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 6px;">Send a Direct Message</h3>
+            <p style="font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 16px;">
+              Fill out this form to prepare a pre-filled direct email message.
+            </p>
+
+            <div class="form-group">
+              <label for="form-name">Your Full Name</label>
+              <input type="text" id="form-name" class="form-control" placeholder="e.g. Hiring Manager" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-email">Your Work Email</label>
+              <input type="email" id="form-email" class="form-control" placeholder="e.g. recruiter@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message">Role Details / Message</label>
+              <textarea id="form-message" class="form-control" rows="4" placeholder="Hi Phani, we'd like to discuss a DevOps/SRE opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 8px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p style="margin-bottom: 8px;">Designed & Built for <strong>Sai Phani Chandra</strong> • DevOps Engineer</p>
+      <p style="font-size: 0.8rem; color: var(--text-muted);">Hyderabad, India • +91 7207020539 • mssphanichandra@gmail.com</p>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-container">
+      <button class="modal-close" id="modal-close" aria-label="Close Modal">&times;</button>
+      <div id="modal-body">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal-overlay" id="resume-modal">
+    <div class="modal-container" style="max-width: 880px; height: 85vh;">
+      <button class="modal-close" id="resume-modal-close" aria-label="Close Modal">&times;</button>
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+        <h3 style="font-size: 1.3rem; font-weight: 700;">Sai Phani Chandra - Resume</h3>
+        <a href="Phani_MSS_Devops.pdf" download="Phani_MSS_Devops.pdf" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem; margin-right: 40px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Download PDF
+        </a>
+      </div>
+      <iframe src="Phani_MSS_Devops.pdf" style="width: 100%; height: calc(100% - 60px); border: 1px solid var(--border-color); border-radius: var(--radius-sm);" title="Resume PDF Preview"></iframe>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
